@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy — rclone</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="sub">rclone</p>
+
+<p>This policy describes how the application <strong>rclone</strong> ("the
+application") handles data. The application is a private installation of the
+open-source program <a href="https://rclone.org/">rclone</a>, operated by a single
+individual ("the operator") on the operator's own server, for the sole purpose of
+backing up the operator's own files to the operator's own Google Drive account.</p>
+
+<h2>Who uses this application</h2>
+<p>The application has exactly one user: its operator, who is also its developer.
+It is not offered to the public, has no sign-up, and no third party is granted
+access to it.</p>
+
+<h2>What data the application accesses</h2>
+<p>When the operator grants access through Google's OAuth consent screen, the
+application uses the Google Drive API to access, on the operator's behalf:</p>
+<ul>
+<li>the contents of files and folders in the operator's Google Drive;</li>
+<li>file and folder metadata, such as names, sizes, modification times, and checksums;</li>
+<li>the basic profile information Google returns with the authorization grant.</li>
+</ul>
+<p>The application accesses only the Google Account of the person who explicitly
+authorized it. It does not access any other account.</p>
+
+<h2>How the data is used</h2>
+<p>Data is used only to transfer, synchronize, verify, and list files between the
+operator's server and the operator's Google Drive. It is not analyzed, profiled,
+indexed, or used for advertising, and it is not used to train any model.</p>
+
+<h2>Where the data goes</h2>
+<p>File contents move directly between the operator's server and Google's servers.
+There is no intermediate service, no hosted backend, and no analytics or telemetry
+endpoint operated by the developer. No data is sold, rented, or transferred to any
+third party.</p>
+
+<h2>Credentials and storage</h2>
+<p>The OAuth access and refresh tokens issued by Google are stored in rclone's local
+configuration file on the operator's own server, readable only by the operating
+system account that runs the application. They are not transmitted anywhere else.
+File contents are retained on that server only for as long as the operator keeps
+them as backups.</p>
+
+<h2>Limited Use disclosure</h2>
+<p>The application's use and transfer of information received from Google APIs to
+any other app adheres to the
+<a href="https://developers.google.com/terms/api-services-user-data-policy">Google
+API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Revoking access</h2>
+<p>Access granted to the application can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.
+Revoking access immediately invalidates the stored tokens. Locally stored tokens can
+additionally be removed by deleting the corresponding entry from rclone's
+configuration file.</p>
+
+<h2>Children</h2>
+<p>The application is not directed at children and has no users other than its adult
+operator.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the revised version will be published at this address with
+an updated date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy can be raised at <a href="https://github.com/luxip7/rclone-policy/issues">github.com/luxip7/rclone-policy/issues</a>.</p>
+
+<footer>
+<a href="index.html">Home</a><a href="terms.html">Terms</a>
+</footer>
+</main>
+</body>
+</html>
